@@ -1,156 +1,270 @@
-<!-- ===================== HERO ===================== -->
+
+<!-- ==================== HEADER ==================== -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dipto%20Karmakar&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0E7490&height=180&section=header&text=Dipto%20Karmakar&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Software%20Engineer&descSize=18&descAlignY=65" alt="Dipto Karmakar — Senior Software Engineer" />
+</p>
+
+<h3 align="center">
+  Full-Stack Engineering · Frontend Depth · Continuous Learning
+</h3>
+
+<p align="center">
+  Building reliable software, simplifying complex systems,<br/>
+  and exploring what's possible beyond my established stack.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Senior+Frontend+Engineer;Full-Stack+Capable;Real-Time+%26+Data-Intensive+Systems;Open+Source+Builder" />
-</p>
-
-<p align="center">
-  Building scalable frontend systems for EU &amp; US product companies — and independently shipping full-stack projects in public, async-first.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/dipto-karmakar/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
-  </a>
   <a href="https://diptokarmakar.me/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?logo=vercel" />
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/dipto-karmakar/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:diptokmk47@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach_out-red?logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dipto0321&color=2c5364&style=flat-square&label=Profile+Views" />
+  <img src="https://img.shields.io/badge/Available_for-Engineering_Opportunities-238636?style=flat-square" alt="Available for engineering opportunities" />
 </p>
 
 ---
 
-## 🧠 Professional Summary
-- 10+ years building **production-grade frontend systems**, with full-stack capability across **Node.js, FastAPI, Django**
-- Specialized in **component-driven architecture** — translating Figma design systems into reusable, scalable UI
-- Independently designing and shipping backend systems — APIs, auth, data modeling — through open source projects
-- Deep experience in **real-time apps, dashboards, and complex UI** for business-critical workflows
-- Trusted by teams across 🇸🇪 🇩🇪 🇺🇸 🇨🇴 🇨🇦 in fully remote, async-first environments
+## About Me
+
+I'm a software engineer with over a decade of experience, primarily focused on frontend engineering, with hands-on experience across the full stack.
+
+I've worked with international product teams on enterprise SaaS platforms, real-time monitoring systems, payment integrations, reusable component libraries, and application modernization.
+
+I particularly enjoy working on problems where the requirements aren't entirely clear, the codebase is unfamiliar, or an existing system needs to evolve without disrupting the people who depend on it.
+
+My strongest technical foundation is in React, TypeScript, and modern frontend architecture. I'm also actively expanding my backend, system design, and applied AI engineering skills through independent projects.
+
+I don't define myself by a particular framework or programming language. I care more about understanding the problem, choosing appropriate tools, and building software that people can use and engineers can maintain.
+
+## Engineering Focus
+
+| Area | Experience & Interests |
+| :--- | :--- |
+| Frontend Engineering | React, TypeScript, component architecture, complex application interfaces |
+| Full-Stack Development | API integration, backend development, authentication, relational data modeling |
+| Software Architecture | Micro-frontends, modular applications, reusable systems, legacy modernization |
+| Real-Time Applications | WebSockets, MQTT, GraphQL, device integration |
+| Engineering Quality | Automated testing, code reviews, maintainability, CI/CD |
+| Applied AI | LLM integration, AI-assisted development, agentic workflows — actively developing |
 
 ---
 
-## ⚡ How I Add Value
-✔ Architect scalable frontend systems (React, Next.js, TypeScript)
-✔ Convert Figma → pixel-perfect, production-ready UI
-✔ Build reusable component libraries & design systems
-✔ Deliver real-time systems (WebSockets, GraphQL)
-✔ Design and ship backend systems independently (FastAPI, PostgreSQL, REST APIs)
-✔ Improve performance, UX, and developer velocity
+## Selected Professional Experience
+
+### ProptechCore — Enterprise PropTech & Energy Management
+
+*Sweden · Remote · Via Proxify*
+
+Worked on a B2B platform focused on property technology and energy management.
+
+- Built and maintained reusable React components and shared UI foundations.
+- Developed onboarding, invitation, and account-management workflows.
+- Implemented real-time dashboards for IoT-based energy monitoring.
+- Collaborated with product, design, and backend teams to deliver and maintain application features.
+
+**Technologies:** React, TypeScript, WebSockets, MQTT, Material UI
+
+### Myze / Brother International — Retail Technology
+
+*Germany · Remote · Via Proxify*
+
+Worked on a tablet-based checkout application involving real-time payments and connected devices.
+
+- Developed checkout interfaces and payment-related workflows.
+- Integrated SumUp payment devices with real-time state synchronization.
+- Worked with backend engineers to define and integrate API contracts.
+- Contributed to multilingual interfaces and retail display functionality.
+
+**Technologies:** React, TypeScript, GraphQL, WebSockets, SumUp
+
+### Kiwibot — Application Modernization
+
+Contributed to the modernization of an existing application used in robotics operations.
+
+- Worked on migrating a legacy console application to an Nx-based micro-frontend architecture.
+- Implemented real-time notification functionality.
+- Contributed to FastAPI endpoints and frontend integration.
+- Refactored shared application styling and theming.
+
+**Technologies:** React, TypeScript, Nx, WebSockets, FastAPI
 
 ---
 
-## 🏗️ Selected Impact (Recent Work)
+## Selected Independent Projects
 
-### 🇸🇪 Proptech SaaS Platform
-- Built a scalable design system adopted across multiple product teams
-- Owned onboarding and invitation flows end-to-end, from design through delivery
-- Developed real-time dashboards for enterprise energy monitoring
+I use independent projects to explore unfamiliar technologies, strengthen my engineering fundamentals, and take responsibility for decisions across the entire application stack.
 
-### 🇩🇪 Real-Time Checkout System
-- Built a tablet-based checkout interface with live payment tracking (WebSockets, SumUp integration)
-- Improved payment transparency through real-time device pairing and state sync
+### SkillVector
 
-### 🌍 Micro-Frontend Migration
-- Refactored a legacy console app into a scalable Nx-based micro-frontend architecture
-- Enabled independent team scaling and faster feature delivery
+**AI-assisted skill assessment and personalized learning paths**
+
+<a href="https://github.com/dipto0321/skillvector">
+  <img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github" alt="SkillVector repository" />
+</a>
+
+Built during Proxify's *Go Beyond Your Stack* hackathon, using Rust without prior experience in the language.
+
+- Persistent learner profiles and skill assessments.
+- Skill-gap analysis and prerequisite-aware learning paths.
+- Progress tracking and personalized AI coaching.
+- Server-rendered, responsive application interface.
+- Automated tests for core domain logic and HTTP workflows.
+
+**Stack:** Rust · Axum · Askama · HTMX · SQLite · Groq
+
+What made this project particularly meaningful was the opportunity to work outside my established ecosystem and deliver a functional application under a tight deadline.
+
+### Spendrift
+
+**Full-stack personal finance management**
+
+[Frontend Repository](https://github.com/dipto0321/spendrift-fe) · [Backend Repository](https://github.com/dipto0321/spendrift-be)
+
+An independent project exploring personal finance management and end-to-end application development.
+
+- Budgeting and expense management.
+- Backend API development and authentication.
+- Relational database modeling.
+- Separation of frontend and backend responsibilities.
+
+**Stack:** React · TypeScript · Python · FastAPI · PostgreSQL
+
+### backendctl
+
+**Backend development tooling**
+
+[View Repository](https://github.com/dipto0321/backendctl)
+
+An independent developer-tooling project exploring backend project initialization, repeatable development workflows, and consistent project structure.
 
 ---
 
-## 🚧 Currently Building
-> Independent projects from my self-directed engineering track — built and shipped solo, end to end.
+## Technical Toolkit
 
-- 🧩 **backendctl** — open source backend project starter → [github.com/dipto0321/backendctl](https://github.com/dipto0321/backendctl)
-- 💰 **Spendrift** — full-stack personal finance tracker (FastAPI + PostgreSQL + React) → [frontend](https://github.com/dipto0321/spendrift-fe) · [backend](https://github.com/dipto0321/spendrift-be)
-- 📝 **Note-Taking App** — FastAPI-based project focused on auth, data modeling, and API design
-- 🤖 Following a structured **AI Engineering roadmap** — LLMs, agentic systems, applied AI tooling
+### Core Strengths
 
----
-
-## 🌍 Remote Collaboration (Proven, Not Claimed)
-- 5+ years working in **fully distributed teams**
-- Strong async workflow using **Jira, GitHub, Slack, Loom**
-- Comfortable with **4–5h overlap with CET time zone**
-- Clear communicator with **C1 English proficiency**
-- Known for **reliability, ownership, and consistent delivery**
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend**
 <p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" />
 </p>
 
-**Backend**
+### Backend & Data
+
 <p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
 </p>
 
-**Data & Infra**
+### Testing, Tooling & Delivery
+
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
+
+### Currently Exploring
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" />
+  <img src="https://img.shields.io/badge/Applied_AI-0D1117?style=flat-square" />
+  <img src="https://img.shields.io/badge/System_Design-0D1117?style=flat-square" />
+</p>
+
+I distinguish between technologies I've worked with professionally, technologies I've used in independent projects, and those I'm still learning. Familiarity is not the same as production expertise.
 
 ---
 
-## 🤝 Leadership & Mentorship
-- Conducted **400+ code reviews**
-- Mentored **20+ developers** to graduation and growth
-- Coached a **10+ person review team**, raising consistency and code quality standards
+## How I Approach Engineering
+
+- **Understand before implementing.** Learn the problem, existing system, and constraints before proposing a solution.
+- **Prefer simplicity.** Choose maintainable solutions over unnecessary abstractions.
+- **Improve incrementally.** Modernize existing systems without introducing avoidable disruption.
+- **Think beyond the interface.** Consider data, business logic, failure states, accessibility, and the people maintaining the software.
+- **Use AI responsibly.** Treat AI-generated code as a contribution that requires understanding, review, and verification.
+- **Stay curious.** Be willing to learn unfamiliar technologies when the problem calls for them.
+
+## Mentorship & Collaboration
+
+My engineering experience also includes mentoring developers and reviewing code through Microverse.
+
+I have helped developers improve their technical fundamentals, provided actionable code-review feedback, and supported review-team coordination.
+
+Having worked with distributed international teams, I'm comfortable with asynchronous communication, technical discussions, written documentation, and collaborating across time zones.
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dipto0321&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dipto0321&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dipto0321&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dipto0321&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+## What I'm Working Towards
+
+My current professional development is focused on becoming a more well-rounded software engineer, rather than simply adding more frameworks to my toolkit.
+
+- Deeper backend engineering and system design.
+- Database design, application reliability, and security fundamentals.
+- Practical LLM integration and AI-native application development.
+- Agentic engineering workflows with human oversight.
+- Building complete products from problem definition through implementation and validation.
 
 ---
 
-## 📫 Contact
-- 💼 LinkedIn: https://www.linkedin.com/in/dipto-karmakar/
-- 🌐 Portfolio: https://diptokarmakar.me/
-- 📧 Email: diptokmk47@gmail.com
+
+## Let's Work Together
+
+I'm currently open to long-term opportunities where I can contribute my frontend expertise while taking broader ownership of software engineering challenges.
+
+| | |
+| :--- | :--- |
+| **Target Roles** | Senior Software Engineer, Senior Frontend Engineer, Senior Full-Stack Engineer |
+| **Work Model** | Remote worldwide or on-site with relocation |
+| **Time Zone** | Flexible across international time zones |
+| **Relocation** | Open to global opportunities, with a preference for Europe |
+| **Engagement** | Permanent employment or long-term contract |
+
+I'm particularly interested in international product teams that value engineering ownership, thoughtful technical decisions, continuous improvement, and solving meaningful problems.
+
+<p align="center">
+  <a href="https://diptokarmakar.me/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dipto-karmakar/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:diptokmk47@gmail.com">Get in touch</a>
+</p>
+
 
 ---
 
-## 🚀 Availability
-Open to **Senior Frontend, Senior Full-Stack, and Lead-level Engineer roles**
-🌍 Remote-first globally (flexible across time zones) · 🇪🇺 Open to relocating within Europe — self-funded, no visa sponsorship required
-Interested in long-term product teams where I can own **architecture, performance, and full-stack delivery**.
-
-<!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
+  <i>Experienced enough to know that there's always more to learn.<br/>
+  Curious enough to keep learning it.</i>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0E7490&height=100&section=footer" alt="" />
 </p>
